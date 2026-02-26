@@ -1,0 +1,110 @@
+body {
+    height:100vh;
+    width: 800px;
+    background: url(../img/bg-repeat.jpg)center center repeat-x;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.conteudo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.informacao {
+    width: 50%;
+    padding: 150px 60px 150px 50px;
+}
+
+.formulario {
+    width: 50%;
+    background-color: #ffffff;
+}
+
+.titulo {
+    font-size: 20px;
+    font-weight: 900;
+    color: #ffffff;
+    padding-bottom: 11px;
+}
+
+.paragrafo {
+    font-size: 15px;
+    font-weight: 400;
+    color: #ffffff;
+}
+
+.formulario{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.nome{
+    padding-top: 20px;
+}
+.email{
+    padding-top: 15px;
+}
+
+.telefone{
+    padding-top: 15px;
+}
+.mensagem{
+        padding-top: 15px;
+
+}
+
+.formulario ul li .input{
+    width: 300px;
+    height: 36px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    padding: 8px;
+}
+
+
+.formulario ul li .textarea {
+    height: 150px;
+    
+}
+
+
+
+.formulario ul li .input.obrigadorios{
+    border: 1px solid #f52e2e;
+}
+
+.formulario ul li .input.preenchido{
+    border-color: #00C22B;
+}
+
+
+.desativado{
+    display: none;
+}
+.ativo{
+    color: #f52e2e;
+    font-size: 8px;
+    display: block;
+}
+
+.btnEnviar{
+    background-color: #3CCC87;
+    font-size: 18px;
+    font-weight: 700;
+    width: 300px;
+    border-radius: 5px;
+    height: 42px;
+    color: #ffffff;
+    border: none;
+    margin: 11px 0 21px 0;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
